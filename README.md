@@ -7,53 +7,84 @@
   Building modern, responsive and user-friendly web applications.
 </p>
 
+---
+
 ## 👩‍💻 About Me
 
-- Based in Baku, Azerbaijan.
-- Completed Frontend Development at Alievs Space Academy.
-- Completed Web Development Professional training at TECHNEST.
-- Currently pursuing a Master's degree in Data Science at Azerbaijan Technical University.
-- Interested in frontend development, UI/UX and modern web technologies.
-- Open to Frontend Internship and Junior Developer opportunities.
+- 📍 Based in Baku, Azerbaijan.
+- 💻 Completed Frontend Development at Alievs Space Academy.
+- 📚 Completed Web Development Professional training at TECHNEST.
+- 🎓 Currently pursuing a Master's degree in Data Science at Azerbaijan Technical University.
+- 🌱 Passionate about frontend development, UI/UX and modern web technologies.
+- 🚀 Continuously improving my technical and problem-solving skills.
+- 💼 Open to Frontend Internship and Junior Frontend Developer opportunities.
+
+---
 
 ## 🛠️ Technologies & Tools
 
-### Frontend
+### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,tailwind,vite" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind" />
 </p>
 
-### Backend & Development Tools
+### Development Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vite" />
 </p>
+
+---
 
 ## 🚀 Featured Project
 
 ### Norsk Lær — Norwegian Language Learning Platform
 
-A full-stack language learning platform featuring:
+A full-stack web application designed to help users learn Norwegian through interactive courses and vocabulary exercises.
+
+**Key Features:**
 
 - Interactive vocabulary cards and audio pronunciation
 - A1–C1 language courses
-- User authentication
-- Course search, filtering and pagination
+- User registration and authentication
+- Course search, filtering, sorting and pagination
 - Learning progress tracking
 - Admin dashboard
 
-**Tech Stack:** React, TypeScript, Tailwind CSS, Redux Toolkit, Node.js, Express.js, MongoDB.
+**Frontend Stack:** React, TypeScript, Tailwind CSS, Redux Toolkit, RTK Query, React Router.
 
-[View Project on GitHub](https://github.com/shabanovasimara/norway)
+**Project Backend:** Node.js, Express.js, MongoDB.
+
+🔗 [View Project on GitHub](https://github.com/shabanovasimara/norway)
+
+---
 
 ## 🎓 Education
 
-- **MSc in Data Science — Data Analytics**  
-  Azerbaijan Technical University | 2025–2027
+**Azerbaijan Technical University**  
+Master's Degree in Data Science — Data Analytics  
+2025–2027 | Ongoing
 
-- **BSc in Mathematics and Computer Science Teaching**  
-  Azerbaijan State Pedagogical University | 2020–2025
+**Azerbaijan State Pedagogical University — Shaki Branch**  
+Bachelor's Degree in Mathematics and Computer Science Teaching  
+2020–2025
+
+---
+
+## 📜 Professional Training
+
+- **Alievs Space Academy** — Frontend Development
+- **TECHNEST** — Web Development Professional
+
+---
+
+## 🌐 Languages
+
+- Azerbaijani — Native
+- English — B1 (Intermediate)
+
+---
 
 ## 📫 Connect with Me
 
@@ -64,4 +95,13 @@ A full-stack language learning platform featuring:
   <a href="mailto:shabanovasimara@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
+  <a href="https://github.com/shabanovasimara">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  Always learning, always building. ✨
 </p>
