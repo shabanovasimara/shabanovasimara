@@ -41,7 +41,7 @@
 
 ### Norsk Lær — Norwegian Language Learning Platform
 
-A full-stack web application designed to help users learn Norwegian through interactive courses and vocabulary exercises.
+An interactive Norwegian language learning platform featuring courses and vocabulary exercises. My contribution focused on frontend development.
 
 **Key Features:**
 
@@ -56,7 +56,7 @@ A full-stack web application designed to help users learn Norwegian through inte
 
 **Project Backend:** Node.js, Express.js, MongoDB.
 
-🔗 [View Project on GitHub](https://github.com/shabanovasimara/norway)
+🔗 [View Project on GitHub](https://github.com/shabanovasimara/norsk-laer)
 
 ---
 
@@ -89,7 +89,7 @@ Bachelor's Degree in Mathematics and Computer Science Teaching
 ## 📫 Connect with Me
 
 <p>
-  <a href="https://www.linkedin.com/in/simara-shabanova-4441a222b">
+  <a href="https://www.linkedin.com/in/simara-shabanova">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:shabanovasimara@gmail.com">
